@@ -1,3 +1,4 @@
+#!/home/hybridubuntu/MakyDEvFolder/lazyTree/.venv/bin/python
 from textual.app import App, ComposeResult
 from textual.widgets import DirectoryTree, Header, Footer
 
