@@ -26,7 +26,7 @@ These instructions explain how to run the application directly from the project 
 3.  **Install dependencies:**
     ```bash
     # This uses the pip inside the new .venv to install dependencies
-    .venv/bin/pip install -r requirements.txt
+   uv  .venv/bin/pip install -r requirements.txt
     ```
 
 4.  **Run the application:**
